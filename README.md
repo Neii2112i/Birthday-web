@@ -75,14 +75,3 @@ Open **`script.js`** and edit the configuration block at the very top of the fil
 - **Playlist Songs:**  
   Place `lagu1.mp3`, `lagu2.mp3`, and `lagu3.mp3` in the root folder, or update titles and artists in `PLAYLIST_SONGS`.
 
----
-
-## 🚀 Deployment (GitHub Pages)
-
-1. Push all files (`index.html`, `style.css`, `script.js`, `foto1.jpg`–`foto6.jpg`, and `lagu1.mp3`–`lagu3.mp3`) to your GitHub repository.
-2. Go to **Settings** → **Pages** in your repository.
-3. Under **Build and deployment**, select **Deploy from a branch** → choose **`main`** (folder `/ (root)`) and click **Save**.
-4. Wait ~1 minute and your birthday website will be live at:
-   ```text
-   https://github.com/Neii2112i/Birthday-web>/
-   ```
